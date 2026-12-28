@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Página principal -->
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/Evaluacion-medica-especializada.jpg</image:loc>
+      <image:title>Dr. Guillermo Rodríguez – Evaluación ortopédica con ecografía en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <!-- Sobre Mí -->
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/sobre-mi</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/Sobre-mi.jpg</image:loc>
+      <image:title>Dr. Guillermo Rodríguez Restrepo – Ortopedista en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <!-- Contacto -->
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/contacto</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Tratamientos Regenerativos -->
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/viscosuplementacion</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/Viscosuplementacion.jpg</image:loc>
+      <image:title>Viscosuplementación con ácido hialurónico para artrosis de rodilla en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/plasma-rico-en-plaquetas</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/Plasma-Rico-en-Plaquetas-(PRP).jpg</image:loc>
+      <image:title>Plasma Rico en Plaquetas PRP – tratamiento regenerativo en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/celulas-mesenguimales</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/celulas-mesenquimales.jpg</image:loc>
+      <image:title>Células mesenquimales para artrosis de rodilla en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/infiltraciones-articulares-o-de-tejidos-blandos-con-antiinflamatorios</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/infiltraciones-articulares.jpg</image:loc>
+      <image:title>Infiltraciones articulares ecoguiadas en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <!-- Pie y Tobillo -->
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/fascitis-plantar</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/Fascitis%20-%20Plantar.jpeg</image:loc>
+      <image:title>Tratamiento de fascitis plantar en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/esguinces-cronicos-de-tobillo</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/esguince-cronico-de-tobillo.jpg</image:loc>
+      <image:title>Esguince crónico de tobillo – diagnóstico y tratamiento en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/fracturas-de-tobillo</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/fracturas-de-tobillo.jpg</image:loc>
+      <image:title>Fracturas de tobillo – tratamiento ortopédico en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/hallux-valgus</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/Hallux-Valgus.jpg</image:loc>
+      <image:title>Hallux Valgus juanete – tratamiento sin dolor en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <!-- Rodilla -->
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/artrosis-de-rodillas</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/artrosis-de-rodilla.jpg</image:loc>
+      <image:title>Artrosis de rodilla – tratamiento con PRP y viscosuplementación en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <!-- Hombro -->
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/sindrome-de-manguito-rotador</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/manguito-rotador.jpg</image:loc>
+      <image:title>Síndrome de manguito rotador – diagnóstico ecográfico en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <!-- Ortopedia Geriátrica -->
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/ortopedia-geriatrica</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/Ortopedia-Geriatrica.jpg</image:loc>
+      <image:title>Ortopedia geriátrica – atención adulto mayor en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <!-- Mano y Muñeca -->
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/tendinitis-de-muneca</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/tendinitis-de-muneca.jpg</image:loc>
+      <image:title>Tendinitis de muñeca – tratamiento especializado en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/sindrome-de-tunel-del-carpo</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/sindrome-de-tunel-del-carpo.jpg</image:loc>
+      <image:title>Síndrome del túnel del carpo – diagnóstico y tratamiento en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/tendinitis-de-quervain</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/tendinitis-de-Quervain.jpg</image:loc>
+      <image:title>Tendinitis de Quervain – dolor de pulgar tratamiento en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/gangliones</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/ganglion-de-mu%C3%B1eca.jpg</image:loc>
+      <image:title>Ganglión de muñeca – aspiración y tratamiento en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/dedos-en-gatillo-o-resorte</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/dedo-en-gatillo.jpg</image:loc>
+      <image:title>Dedo en gatillo – tratamiento con infiltraciones en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/fracturas-de-radio-distal</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/fracturas-de-radio-distal.jpg</image:loc>
+      <image:title>Fracturas de radio distal – tratamiento ortopédico en Medellín</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://guillermorodriguezortopedista.com/fracturas-de-antebrazo</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://guillermorodriguezortopedista.com/fracturas-de-antebrazo.jpg</image:loc>
+      <image:title>Fracturas de antebrazo – traumatología especializada en Medellín</image:title>
+    </image:image>
+  </url>
+
+</urlset>

@@ -1,0 +1,26 @@
+{
+  "name": "Dr. Guillermo Rodríguez Restrepo – Ortopedia y Traumatología",
+  "version": "1.0.0",
+  "description": "Información de contacto, ubicación, horarios y tratamientos ortopédicos del Dr. Guillermo Rodríguez Restrepo en Medellín, Colombia.",
+  "endpoint": "https://guillermorodriguezortopedista.com/contacto",
+  "documentation": "https://guillermorodriguezortopedista.com/llms.txt",
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  },
+  "tools": [
+    {
+      "name": "get_clinic_info",
+      "description": "Devuelve dirección, teléfono, WhatsApp, horarios y ubicación del consultorio en Medellín."
+    },
+    {
+      "name": "list_treatments",
+      "description": "Lista los tratamientos de medicina regenerativa, pie, tobillo, rodilla, hombro, mano y muñeca."
+    },
+    {
+      "name": "request_appointment",
+      "description": "Genera el enlace de WhatsApp para agendar una cita ortopédica presencial o por telemedicina."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# Robots.txt – Dr. Guillermo Rodríguez Restrepo | Ortopedista Medellín
+# https://guillermorodriguezortopedista.com
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /500
+
+# Content Signals (how AI agents may use this content)
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+# Páginas legales permitidas para verificación de confianza
+Allow: /aviso-de-privacidad
+Allow: /terminos-y-condiciones
+Allow: /descargo-de-responsabilidad
+Allow: /compromiso-de-etica
+
+# Bots de búsqueda principales
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Bots de IA (permitidos para visibilidad)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Sitemap
+Sitemap: https://guillermorodriguezortopedista.com/sitemap.xml
+
+# LLM Content Files
+# https://guillermorodriguezortopedista.com/llms.txt
+# https://guillermorodriguezortopedista.com/llms-full.txt

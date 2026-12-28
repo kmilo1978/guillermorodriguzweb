@@ -1,0 +1,117 @@
+import { Link } from 'react-router-dom';
+
+export default function SiteFooter() {
+  return (
+    <footer className="bg-gray-900 text-white/70 py-8 sm:py-10 px-4 sm:px-6">
+      <div className="max-w-[1200px] mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-[1.5fr_1fr_1fr_1fr] gap-6 md:gap-8 mb-6 md:mb-8">
+          {/* Brand */}
+          <div className="opacity-0 animate-fade-up" style={{ animationDelay: '0.1s' }}>
+            <img
+              src="/logo-guillermo-rodriguez-footer.png"
+              alt="Logo Dr. Guillermo Rodríguez Restrepo – Ortopedista en Medellín"
+              className="h-16 sm:h-20 w-auto object-contain mb-4"
+              loading="lazy"
+              decoding="async"
+            />
+            <p className="text-base font-bold text-white mb-1">Dr. Guillermo Rodríguez Restrepo</p>
+            <p className="text-xs text-[#25D366] font-semibold mb-3">Ortopedista y Traumatólogo · Medellín</p>
+            <p className="text-xs sm:text-[13px] leading-relaxed text-white/70">
+              Torre Medical · Calle 7 #39-107 · Consultorio 609<br/>
+              Medellín, Antioquia, Colombia<br/>
+              "Ortopedia con Calidad Humana"
+            </p>
+          </div>
+
+          {/* Contact + Hours */}
+          <div className="opacity-0 animate-fade-up" style={{ animationDelay: '0.15s' }}>
+            <p className="text-xs font-bold uppercase tracking-widest text-white/90 mb-4">Contacto</p>
+            <ul className="list-none flex flex-col gap-2 text-xs sm:text-[13px] text-white/70 mb-4">
+              <li className="space-y-1">
+                <div className="text-[10px] uppercase tracking-widest text-white/60">Dirección</div>
+                <span>Calle 7 # 39-107<br/>Consultorio 609, Medellín</span>
+              </li>
+              <li>
+                <div className="text-[10px] uppercase tracking-widest text-white/60 mb-1">Teléfono / WhatsApp</div>
+                <a href="tel:+573244081281" className="hover:text-white transition-colors block">
+                  +57 324 408 1281
+                </a>
+              </li>
+              <li>
+                <a href="mailto:agendasortopediaguillermorodmd@gmail.com" className="hover:text-white transition-colors break-all">
+                  agendasortopediaguillermorodmd@gmail.com
+                </a>
+              </li>
+            </ul>
+            <p className="text-xs font-bold uppercase tracking-widest text-white/90 mb-3">Horarios</p>
+            <ul className="list-none flex flex-col gap-2 text-xs sm:text-[13px] text-white/70">
+              <li><div className="font-semibold text-white/80">Mar y Jue</div><span>2:00 pm – 6:30 pm</span></li>
+              <li><div className="font-semibold text-white/80">Mié y Vie</div><span>7:30 am – 6:30 pm</span></li>
+              <li><div className="font-semibold text-white/80">Sábados</div><span>7:30 am – 1:00 pm</span></li>
+            </ul>
+          </div>
+
+          {/* Navigation */}
+          <div className="opacity-0 animate-fade-up" style={{ animationDelay: '0.2s' }}>
+            <p className="text-xs font-bold uppercase tracking-widest text-white/90 mb-4">Navegación</p>
+            <ul className="list-none flex flex-col gap-1.5 mb-3">
+              <li><Link to="/sobre-mi" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Sobre Mí</Link></li>
+              <li><Link to="/contacto" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Contacto</Link></li>
+            </ul>
+            <p className="text-xs font-bold uppercase tracking-widest text-white/90 mb-2">Tratamientos Regenerativos</p>
+            <ul className="list-none flex flex-col gap-1 mb-3">
+              <li><Link to="/plasma-rico-en-plaquetas" className="text-xs text-white/70 no-underline hover:text-white transition-colors">PRP – Plasma Rico en Plaquetas</Link></li>
+              <li><Link to="/viscosuplementacion" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Viscosuplementación</Link></li>
+              <li><Link to="/celulas-mesenguimales" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Células Mesenquimales</Link></li>
+              <li><Link to="/infiltraciones-articulares-o-de-tejidos-blandos-con-antiinflamatorios" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Infiltraciones Articulares</Link></li>
+            </ul>
+            <p className="text-xs font-bold uppercase tracking-widest text-white/90 mb-2">Pie, Tobillo y Rodilla</p>
+            <ul className="list-none flex flex-col gap-1">
+              <li><Link to="/fascitis-plantar" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Fascitis Plantar</Link></li>
+              <li><Link to="/esguinces-cronicos-de-tobillo" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Esguinces Crónicos de Tobillo</Link></li>
+              <li><Link to="/fracturas-de-tobillo" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Fracturas de Tobillo</Link></li>
+              <li><Link to="/hallux-valgus" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Hallux Valgus</Link></li>
+              <li><Link to="/artrosis-de-rodillas" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Artrosis de Rodillas</Link></li>
+            </ul>
+          </div>
+
+          {/* Services + Legal */}
+          <div className="opacity-0 animate-fade-up" style={{ animationDelay: '0.25s' }}>
+            <p className="text-xs font-bold uppercase tracking-widest text-white/90 mb-2">Hombro, Mano y Muñeca</p>
+            <ul className="list-none flex flex-col gap-1 mb-3">
+              <li><Link to="/sindrome-de-manguito-rotador" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Manguito Rotador</Link></li>
+              <li><Link to="/sindrome-de-tunel-del-carpo" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Túnel del Carpo</Link></li>
+              <li><Link to="/tendinitis-de-quervain" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Tendinitis de Quervain</Link></li>
+              <li><Link to="/tendinitis-de-muneca" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Tendinitis de Muñeca</Link></li>
+              <li><Link to="/dedos-en-gatillo-o-resorte" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Dedos en Gatillo</Link></li>
+              <li><Link to="/gangliones" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Gangliones</Link></li>
+              <li><Link to="/fracturas-de-radio-distal" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Fracturas de Radio Distal</Link></li>
+              <li><Link to="/fracturas-de-antebrazo" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Fracturas de Antebrazo</Link></li>
+              <li><Link to="/ortopedia-geriatrica" className="text-xs text-white/70 no-underline hover:text-white transition-colors">Ortopedia Geriátrica</Link></li>
+            </ul>
+            <p className="text-xs font-bold uppercase tracking-widest text-white/90 mb-2">Legal</p>
+            <ul className="list-none flex flex-col gap-1">
+              <li><Link to="/aviso-de-privacidad" className="text-xs text-white/70 no-underline transition-colors hover:text-white">Aviso de Privacidad</Link></li>
+              <li><Link to="/terminos-y-condiciones" className="text-xs text-white/70 no-underline transition-colors hover:text-white">Términos y Condiciones</Link></li>
+              <li><Link to="/descargo-de-responsabilidad" className="text-xs text-white/70 no-underline transition-colors hover:text-white">Descargo de Responsabilidad</Link></li>
+              <li><Link to="/compromiso-de-etica" className="text-xs text-white/70 no-underline transition-colors hover:text-white">Compromiso de Ética</Link></li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="border-t border-white/10 pt-4 opacity-0 animate-fade-up" style={{ animationDelay: '0.3s' }}>
+          <p className="text-[10px] text-white/60 leading-relaxed text-center mb-2 max-w-3xl mx-auto">
+            <span className="font-semibold text-white/70">Aviso legal:</span> La información contenida en este sitio es de carácter informativo y educativo. No constituye consejo médico, diagnóstico ni prescripción. Consulte siempre a un médico especialista ante cualquier síntoma o condición de salud.{' '}
+            <Link to="/descargo-de-responsabilidad" className="underline hover:text-white/70 transition-colors">Descargo de responsabilidad</Link>.
+          </p>
+          <div className="text-[10px] text-white/60 text-center">
+            <p className="mb-1">
+              © {new Date().getFullYear()} Dr. Guillermo Rodríguez Restrepo. Todos los derechos reservados.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
